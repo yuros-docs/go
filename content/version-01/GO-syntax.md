@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T22:41:00+07:00
+date: 2026-12-28
 title: "Go Syntax"
 group: 3D
 sorts: 4
