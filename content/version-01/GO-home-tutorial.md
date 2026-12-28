@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T20:33:00+07:00
 title: "Go Tutorial"
-group: "Go"
+group: "3D"
 sorts: 1
 terms: "programing"
 owner: Rifky Zainul Muttaqin
@@ -93,4 +93,4 @@ Windows, Linux, macOS, dan bisa langsung dicoba lewat editor berbasis browser (T
 
 ## Reference
 
-- W3Schools. (n.d.). *Go Tutorial*. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/go/index.php
+- W3Schools. GO, Tutorial. https://www.w3schools.com/go/index.php
