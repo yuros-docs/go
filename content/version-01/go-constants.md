@@ -84,7 +84,7 @@ func main() {
 
 ### code snipet 4
 
-Nilai berurutan dengan `iota`.
+Nilai berurutanndengan `iota`.
 
 ```go
 package main
