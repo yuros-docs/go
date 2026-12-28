@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T22:32:00+07:00
+date: 2026-12-28
 title: "Go Introduction"
 group: 3D
 sorts: 2
