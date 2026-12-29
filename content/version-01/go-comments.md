@@ -133,5 +133,5 @@ Materi ini tidak memiliki pembahasan khusus mengenai spesifikasi teknis.
  
 ## Reference
  
-- W3Schools. *Go comments*. https://www.w3schools.com/go/go_comments.php
+- W3Schools. (n.d.). *Go comments*. https://www.w3schools.com/go/go_comments.php
  
