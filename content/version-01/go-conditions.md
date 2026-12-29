@@ -1,11 +1,11 @@
 ---
-date: 2026-12-29
+date: 2026-12-28T09:00:00+07:00
 title: "Go Conditions"
 group: "Go"
 sorts: 9
-terms: "programing"
+terms: "programming"
 owner: nadisa
-description: "tejemahan go conditions"
+description: "terjemahan go conditions"
 ---
 
 ## General
@@ -25,7 +25,7 @@ Di Go ada `if` untuk syarat pertama, `else if` kalau mau mengecek syarat lain, d
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Contoh dari W3Schools.
 
@@ -41,7 +41,7 @@ func main() {
 }
 ```
 
-### code snipet 2
+### code snippet 2
 
 Memakai variabel di dalam `if`.
 
@@ -58,7 +58,7 @@ func main() {
 }
 ```
 
-### code snipet 3
+### code snippet 3
 
 Memakai `else`.
 
@@ -77,7 +77,7 @@ func main() {
 }
 ```
 
-### code snipet 4
+### code snippet 4
 
 Memakai `else if`.
 
@@ -98,7 +98,7 @@ func main() {
 }
 ```
 
-### code snipet 5
+### code snippet 5
 
 `if` di dalam `if`.
 
@@ -129,14 +129,14 @@ W3Schools tidak membahas keamanan di bagian ini. Kalau kondisi dipakai untuk men
 
 Syarat dicek dari atas ke bawah. Begitu ada yang cocok, sisanya dilewati. Makanya urutan berpengaruh. Kalau di snippet 4 syarat `nilai >= 70` ditaruh paling atas, nilai 90 pun akan dapat B.
 
-## Spesifications
+## Specifications
 
 - Syarat harus menghasilkan `true` atau `false`
 - Kurung kurawal wajib ada walaupun isinya satu baris
 - `else` harus sebaris dengan kurung kurawal penutup sebelumnya
 - Tanda kurung `( )` di sekitar syarat tidak wajib
 
-## Compability
+## Compatibility
 
 | Teknologi | Keterangan |
 | --- | --- |
