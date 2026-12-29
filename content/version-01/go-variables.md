@@ -5,7 +5,7 @@ group:
 sorts: 2
 terms: programing
 owner: nadisa
-description: Terjemahan materi Go Variables.
+description: Terjemahan materi Go Variables.=.
 ---
  
 ## General
