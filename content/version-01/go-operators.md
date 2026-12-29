@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-28 09:00:00 +0700
 title: "Go Operators"
 group: "Go"
 sorts: 8
-terms: "programing"
+terms: "programming"
 owner: nadisa
 description: "Mengenal operator di Go"
 ---
@@ -28,7 +28,7 @@ Untuk program sederhana, bitwise agak jarang dipakai. Empat kelompok lainnya ham
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Contoh dari W3Schools dengan operator `+`.
 
@@ -47,7 +47,7 @@ func main() {
 }
 ```
 
-### code snipet 2
+### code snippet 2
 
 Operator hitungan.
 
@@ -65,7 +65,7 @@ func main() {
 }
 ```
 
-### code snipet 3
+### code snippet 3
 
 Mengubah isi variabel dengan operator penugasan.
 
@@ -82,7 +82,7 @@ func main() {
 }
 ```
 
-### code snipet 4
+### code snippet 4
 
 Membandingkan dua nilai.
 
@@ -99,7 +99,7 @@ func main() {
 }
 ```
 
-### code snipet 5
+### code snippet 5
 
 Menggabungkan kondisi.
 
@@ -124,13 +124,13 @@ Tidak dibahas di halaman W3Schools.
 
 Pembagian dua `int` menghasilkan `int`, jadi `17 / 5` hasilnya 3 dan angka di belakang koma dibuang. Seperti matematika biasa, perkalian dan pembagian dikerjakan lebih dulu daripada penjumlahan. Pakai tanda kurung kalau urutannya mau diubah.
 
-## Spesifications
+## Specifications
 
 - Dua variabel yang dihitung harus bertipe sama
 - `++` dan `--` hanya bisa ditulis setelah nama variabel
 - Hasil operator perbandingan dan logika adalah `true` atau `false`
 
-## Compability
+## Compatibility
 
 | Teknologi | Keterangan |
 | --- | --- |
