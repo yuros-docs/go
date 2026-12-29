@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-28 09:00:00 +0700
 title: "Go Data Types"
 group: "Go"
 sorts: 5
-terms: "programing"
+terms: "programming"
 owner: nadisa
 description: "terjemahan tipe data dasar di Go"
 ---
@@ -32,7 +32,7 @@ Go memiliki tiga tipe data dasar:
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Contoh dari W3Schools untuk tipe `float64`.
 
@@ -47,7 +47,7 @@ func main() {
 }
 ```
 
-### code snipet 2
+### code snippet 2
 
 Beberapa tipe data dalam satu program.
 
@@ -66,7 +66,7 @@ func main() {
 }
 ```
 
-### code snipet 3
+### code snippet 3
 
 Boolean dari hasil perbandingan.
 
@@ -99,7 +99,7 @@ func main() {
 }
 ```
 
-### code snipet 5
+### code snippet 5
 
 Mengubah `int` ke `float64` supaya hasil baginya tidak dibulatkan ke bawah.
 
@@ -126,7 +126,7 @@ Tidak ada pembahasan khusus di W3Schools. Yang perlu diperhatikan adalah batas u
 
 Go tidak mencampur tipe data secara otomatis. Variabel `int` dan `float64` harus disamakan dulu tipenya sebelum dihitung bersama. Ukuran `int` sendiri mengikuti sistem yang dipakai, bisa 32 atau 64 bit.
 
-## Spesifications
+## Specifications
 
 | Tipe | Ukuran |
 | --- | --- |
@@ -136,7 +136,7 @@ Go tidak mencampur tipe data secara otomatis. Variabel `int` dan `float64` harus
 | `float32` | 32 bit |
 | `float64` | 64 bit |
 
-## Compability
+## Compatibility
 
 | Teknologi | Keterangan |
 | --- | --- |
