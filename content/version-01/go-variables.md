@@ -2,7 +2,7 @@
 date: 2026-12-28 
 title: Go Variables
 group:
-sorts: 
+sorts: 2
 terms: programing
 owner: nadisa
 description: Terjemahan materi Go Variables.
