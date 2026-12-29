@@ -1,15 +1,15 @@
 ---
-date: 2026-12-29
+date: 2026-12-28 09:00:00 +0700
 title: "Go Arrays"
 group: "Go"
 sorts: 6
-terms: "programing"
+terms: "programming"
 owner: nadisa
 description: "terjemahan arrays di go"
 ---
 
 ## General
-#### Pengertian Arrays
+### Pengertian Arrays
 Array digunakan untuk menyimpan beberapa nilai dengan tipe data yang sama di dalam satu variabel, alih-alih mendeklarasikan variabel yang terpisah untuk setiap nilai.
 
 Kalau ada banyak data yang jenisnya sama, repot juga kalau harus dibuatkan variabel satu per satu. Dengan array, semuanya bisa disimpan dalam satu variabel.
@@ -27,7 +27,7 @@ Setiap isi array punya nomor urut yang disebut indeks, dan mulainya dari 0. Jadi
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Contoh dari W3Schools, cuma mengisi indeks 1 dan 2.
 
@@ -42,7 +42,7 @@ func main() {
 }
 ```
 
-### code snipet 2
+### code snippet 2
 
 Array berisi teks.
 
@@ -57,7 +57,7 @@ func main() {
 }
 ```
 
-### code snipet 3
+### code snippet 3
 
 Mengambil data dari array.
 
@@ -73,7 +73,7 @@ func main() {
 }
 ```
 
-### code snipet 4
+### code snippet 4
 
 Mengganti isi array.
 
@@ -89,7 +89,7 @@ func main() {
 }
 ```
 
-### code snipet 5
+### code snippet 5
 
 Array yang baru diisi sebagian dan mengecek panjangnya.
 
@@ -113,14 +113,14 @@ W3Schools tidak membahas bagian ini.
 
 Array cocok untuk data yang jumlahnya sudah pasti. Saat array dimasukkan ke variabel lain, isinya ikut disalin, jadi perubahan di salinan tidak memengaruhi array yang asli. Untuk data yang jumlahnya bisa berubah, lebih enak pakai slice.
 
-## Spesifications
+## Specifications
 
 - Semua isi harus bertipe sama
 - Panjang array tidak bisa berubah
 - Indeks mulai dari 0
 - `[3]int` dan `[5]int` dianggap tipe yang berbeda
 
-## Compability
+## Compatibility
 
 | Teknologi | Keterangan |
 | --- | --- |
