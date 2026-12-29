@@ -1,16 +1,16 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28 09:00:00 +0700
 title: Go Comments
 group:
 sorts: 1
-terms: programing
+terms: programming
 owner: nadisa
 description: Terjemahan materi Go Comments.
 ---
  
 ## General
 
-## Pengertian Comments
+### Pengertian Comments
 Komentar adalah teks yang diabaikan saat program dijalankan. Komentar dapat digunakan untuk menjelaskan code dan membuat code lebih mudah dibaca. Komentar juga dapat digunakan untuk mencegah code dijalankan ketika sedang menguji code alternatif. Go mendukung komentar satu baris dan komentar banyak baris.
  
 #### Komentar Satu Baris
@@ -133,5 +133,5 @@ Materi ini tidak memiliki pembahasan khusus mengenai spesifikasi teknis.
  
 ## Reference
  
-- W3Schools. *Go comments*. https://www.w3schools.com/go/go_comments.php
+- W3Schools. (n.d.). *Go comments*. https://www.w3schools.com/go/go_comments.php
  
