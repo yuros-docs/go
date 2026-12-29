@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-28 09:00:00 +07:00
 title: "Go Slices"
 group: "Go"
 sorts: 7
-terms: "programing"
+terms: "programming"
 owner: nadisa
 description: "terjemahan slice di Go"
 ---
@@ -27,7 +27,7 @@ Di slice ada istilah panjang dan kapasitas. Panjang adalah jumlah data yang ada 
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Contoh dari W3Schools yang saya pendekkan, slice dibuat dari array.
 
@@ -43,7 +43,7 @@ func main() {
 }
 ```
 
-### code snipet 2
+### code snippet 2
 
 Membuat slice langsung dengan isinya.
 
@@ -60,7 +60,7 @@ func main() {
 }
 ```
 
-### code snipet 3
+### code snippet 3
 
 Membuat slice dengan `make()`.
 
@@ -77,7 +77,7 @@ func main() {
 }
 ```
 
-### code snipet 4
+### code snippet 4
 
 Menambah data dengan `append()`.
 
@@ -93,7 +93,7 @@ func main() {
 }
 ```
 
-### code snipet 5
+### code snippet 5
 
 Mengubah slice yang berasal dari array.
 
@@ -120,14 +120,14 @@ Bagian ini tidak ada di W3Schools. Dari snippet 5 kelihatan kalau mengubah slice
 
 Slice sebenarnya menunjuk ke sebuah array. Saat datanya ditambah dan kapasitasnya sudah penuh, Go membuat tempat baru yang lebih besar. Hasil `append()` harus disimpan lagi ke variabel, contohnya `data = append(data, 5)`.
 
-## Spesifications
+## Specifications
 
 - Slice kosong punya panjang 0 dan kapasitas 0
 - Pada `[2:4]`, data di indeks 4 tidak ikut diambil
 - Kalau kapasitas di `make()` tidak ditulis, nilainya sama dengan panjang
 - Semua isi harus bertipe sama
 
-## Compability
+## Compatibility
 
 | Teknologi | Keterangan |
 | --- | --- |
