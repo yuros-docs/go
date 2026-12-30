@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28
+date: 2026-12-28 09:00:00 +07:00
 title: "Go Constants"
 group: "Go"
 sorts: 3
-terms: "programing"
+terms: "programming"
 owner: nadisa
 description: "Penjelasan konstanta pada bahasa Go, termasuk konstanta bertipe, tanpa tipe, dan iota"
 ---
