@@ -1,18 +1,22 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28T09:00:00+07:00
 title: Go Variables
 group:
-sorts: 
+sorts: 2
 terms: programing
 owner: nadisa
 description: Terjemahan materi Go Variables.
 ---
  
 ## General
+Variabeladalah wadah buat menyimpan data. Isinya bisa macam-macam, misalnya angka bulat (`int`), angka desimal (`float32`), teks (`string`), atau nilai benar dan salah (`bool`).
 
-## Pengertian Variabel
- 
-Variabel adalah wadah untuk menyimpan nilai data.
+Ada dua cara membuat variabel di Go. Yang pertama pakai kata `var`, lalu diikuti nama dan tipenya. Yang kedua pakai tanda `:=`, dan ini lebih singkat karena tipenya ditentukan sendiri oleh Go dari nilai yang kita isi.
+
+Bedanya, `var` bisa dipakai di dalam atau di luar fungsi, dan nilainya boleh diisi belakangan. Kalau `:=` cuma bisa dipakai di dalam fungsi dan harus langsung ada nilainya.
+
+Variabel yang belum diisi juga tidak benar-benar kosong. Go memberi nilai bawaan sesuai tipenya, contohnya `0` untuk `int` dan `false` untuk `bool`.
+
  
 #### Tipe Variabel di Go
  
@@ -212,5 +216,7 @@ Materi ini tidak memiliki pembahasan khusus mengenai spesifikasi teknis.
  
 ## Reference
  
-- W3Schools. (n.d.). *Go tutorial*. https://www.w3schools.com/go/go_variables.php
+- The Go Authors. (2026). *The Go programming language specification*. https://go.dev/ref/spec
+- W3Schools. (n.d.). *Go variables*. https://www.w3schools.com/go/go_variables.php
+- W3Schools. (n.d.). *Go variable naming rules*. https://www.w3schools.com/go/go_variable_naming_rules.php
  
